@@ -35,23 +35,52 @@ structured troubleshooting, empathy, and a resolution-first mindset.
 
 ## Portfolio Projects
 
-### Customer Support
+## Portfolio Projects
 
-- Customer Support Case Studies
-- Zendesk Ticket Management
+### Customer Support Case Studies
+
+| Project | Key Skills | Status |
+|---|---|---|
+| [CS-001 — Duplicate Subscription Charge](customer-support/01-duplicate-subscription-charge.md) | Customer communication, billing investigation, Zendesk workflow, escalation, refund resolution | Completed |
+
+### Featured Project
+
+#### CS-001 — Duplicate Subscription Charge
+
+An end-to-end SaaS customer support simulation
+covering the complete ticket lifecycle, from initial
+customer contact to investigation, cross-department
+escalation and final resolution.
+
+**Key competencies demonstrated:**
+
+- Customer empathy and de-escalation
+- Professional written communication
+- Ticket classification and management
+- Billing investigation
+- Internal documentation
+- Cross-functional collaboration
+- Customer retention strategies
+- Resolution and follow-up management
+
+[Read the complete case study →](customer-support/01-duplicate-subscription-charge.md)
+
+### Upcoming Projects
+
+- Account Login Failure
+- Angry Customer & Cancellation
+- Omnichannel Ticket Management
 - Multilingual Customer Support
-- Customer Experience and Quality Assurance
+- Knowledge Base Development
+- Multiple Ticket Queue & SLA Management
+- Customer Support Quality Assurance
+- SaaS & Technical Troubleshooting
 
-### Technical Support
+---
 
-- SaaS Troubleshooting
-- Technical Knowledge Base
-- IT Support and Security Labs
+All my projects are based on practical labs and simulated customer support scenarios.
 
-Projects are added as they are completed and reviewed.
-
-All projects are educational exercises, practical labs,
-or simulated customer support scenarios.
+I am currently seeking my first professional opportunity in Customer Support, where I can apply my knowledge, contribute to customer satisfaction, and continue growing professionally.
 
 ## Languages
 
