@@ -1,72 +1,66 @@
-# Igor Espleter | IT & Customer Support Portfolio
+# Igor Espleter
+### Customer & Technical Support Portfolio
 
-**Trilingual IT & Customer Support Professional**
+**Trilingual Support Professional | English, Portuguese & Spanish**
 
 Google IT Support Professional Certificate | Zendesk Agent Badge
 
----
-
 ## About Me
 
-I am a trilingual professional transitioning into IT and Technical
-Customer Support, combining technical training with international
-business experience and strong communication skills.
+I am a trilingual professional transitioning into Customer Support,
+SaaS Support, and Technical Support.
 
-My background includes working with international clients at
-Evergreen and living in Brazil, the United States, Spain,
-and Portugal.
+My background includes international client communication at
+Evergreen and experience living in Brazil, the United States,
+Spain, and Portugal.
 
-I am passionate about technology, structured troubleshooting,
-customer experience, and continuous professional development.
+I combine customer-focused communication with technical knowledge,
+structured troubleshooting, empathy, and a resolution-first mindset.
 
 ## Professional Credentials
 
 - Google IT Support Professional Certificate
 - Zendesk Agent Badge
 
-## Technical Skills
+## Core Competencies
 
-- IT Support and Troubleshooting
-- Windows and Linux
-- Computer Networking
-- TCP/IP, DNS and DHCP
-- System Administration Fundamentals
-- IT Security Fundamentals
+- Customer Support and Customer Experience
 - Zendesk and Ticket Management
-- Omnichannel Customer Support
-- Technical Documentation
+- Omnichannel Support
+- Customer Escalation and De-escalation
+- Multilingual Communication
+- Technical Troubleshooting
+- Knowledge Base Documentation
+- IT Support and Networking Fundamentals
 
-## Portfolio Roadmap
+## Portfolio Projects
 
-This portfolio is currently under development.
+### Customer Support
 
-Planned projects include:
-
-- IT Troubleshooting Labs
-- Zendesk Support Scenarios
-- Technical Knowledge Base
-- IT Security and Infrastructure
+- Customer Support Case Studies
+- Zendesk Ticket Management
 - Multilingual Customer Support
+- Customer Experience and Quality Assurance
 
-All projects are educational labs, personal projects,
-or simulated professional scenarios.
+### Technical Support
+
+- SaaS Troubleshooting
+- Technical Knowledge Base
+- IT Support and Security Labs
+
+Projects are added as they are completed and reviewed.
+
+All projects are educational exercises, practical labs,
+or simulated customer support scenarios.
 
 ## Languages
 
-- Portuguese — Native
-- English — Fluent
-- Spanish — Fluent
+- Portuguese: Native
+- English: Fluent
+- Spanish: Fluent
 
-## Professional Interests
-
-- IT Support
-- Technical Support
-- Service Desk
-- SaaS Customer Support
-- CRM Platforms
-
-## Connect with Me
+## Contact
 
 [LinkedIn](https://www.linkedin.com/in/igor-espleter/)
 
-Open to remote professional opportunities.
+Available for remote professional opportunities.
