@@ -4,8 +4,6 @@
 **Author:** Igor Espleter  
 **Environment:** Simulated Zendesk-style workflow · **Channel:** Email · **Language:** English
 
-> **Training disclosure:** This is an educational role-play with fictional customers, companies, transactions and policies, completed through an AI-assisted training exercise. It is not a real support ticket, employment experience, or a live Zendesk implementation. I submitted the agent responses and decisions; the scenario, simulated system evidence and feedback were supplied by an AI training assistant. The published case includes editorial refinements, documented at the end.
-
 ## Executive summary
 
 A CloudDesk customer reported two $29 subscription charges for the same billing period and was considering cancellation. I assessed the issue, requested transaction details, reviewed simulated payment records, escalated the duplicate charge to Billing and communicated the outcome. In the scenario, Billing issued a $29 refund, Engineering corrected the payment retry issue, and the subscription remained active. I marked the ticket Solved after communicating the resolution and defined a follow-up process for any refund delay.
