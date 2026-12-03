@@ -41,7 +41,7 @@ structured troubleshooting, empathy, and a resolution-first mindset.
 
 | Project | Key Skills | Status |
 |---|---|---|
-| [CS-001 — Duplicate Subscription Charge](customer-support/01-duplicate-subscription-charge.md) | Customer communication, billing investigation, Zendesk workflow, escalation, refund resolution | Completed |
+| [CS-001 — Duplicate Subscription Charge](customer-support/duplicate-subscription-charge.md) | Customer communication, billing investigation, Zendesk workflow, escalation, refund resolution | Completed |
 
 ### Featured Project
 
@@ -63,7 +63,7 @@ escalation and final resolution.
 - Customer retention strategies
 - Resolution and follow-up management
 
-[Read the complete case study →](customer-support/01-duplicate-subscription-charge.md)
+[Read the complete case study →](customer-support/duplicate-subscription-charge.md)
 
 ### Upcoming Projects
 
