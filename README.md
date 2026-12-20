@@ -35,7 +35,14 @@ structured troubleshooting, empathy, and a resolution-first mindset.
 
 ## Portfolio Projects
 
-## Portfolio Projects
+### Application Support Case Studies
+
+A client’s US stock quotes stopped updating while Canadian prices kept moving. These two simulated investigations show how I checked the service, measured the impact and explained my findings to the client and the next support team.
+
+| Case study | What I investigated | Skills |
+|---|---|---|
+| [AS-002 — US quotes stopped updating](application-support/linux-quote-freeze.md) | How I traced three rejected subscriptions to US access errors | Linux, Bash, journal and application logs, escalation |
+| [AS-003 — Who was affected by US access denials?](application-support/sql-access-review.md) | Which clients received denials and whether the reporting account had US access | SQL, joins, aggregation, time filters and data validation |
 
 ### Customer Support Case Studies
 
