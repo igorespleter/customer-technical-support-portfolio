@@ -1,0 +1,64 @@
+[
+  {
+    "observedAt": "2026-12-18T15:36:00Z",
+    "path": "/v1/quotes/AAPL",
+    "status": 403,
+    "headers": {"Content-Type": "application/json", "X-Request-ID": "sim-4011"},
+    "body": {
+      "authenticated": true,
+      "symbol": "AAPL",
+      "subscriptionActive": false,
+      "market": "US",
+      "clientId": "CLIENT-1042",
+      "error": "INSUFFICIENT_ENTITLEMENTS"
+    }
+  },
+  {
+    "observedAt": "2026-12-18T15:36:02Z",
+    "path": "/v1/quotes/RY.TO",
+    "status": 200,
+    "headers": {"Content-Type": "application/json", "X-Request-ID": "sim-4012"},
+    "body": {
+      "authenticated": true,
+      "symbol": "RY.TO",
+      "subscriptionActive": true,
+      "market": "CA",
+      "clientId": "CLIENT-1042",
+      "quoteTime": "2026-12-18T15:36:01Z",
+      "bid": 150.20,
+      "ask": 150.23
+    }
+  },
+  {
+    "observedAt": "2026-12-18T15:42:10Z",
+    "path": "/v1/quotes/AAPL",
+    "status": 200,
+    "headers": {"Content-Type": "application/json", "X-Request-ID": "sim-5011"},
+    "body": {
+      "authenticated": true,
+      "symbol": "AAPL",
+      "subscriptionActive": true,
+      "market": "US",
+      "clientId": "CLIENT-1042",
+      "quoteTime": "2026-12-18T15:29:59Z",
+      "bid": 185.40,
+      "ask": 185.45
+    }
+  },
+  {
+    "observedAt": "2026-12-18T15:43:00Z",
+    "path": "/v1/quotes/AAPL",
+    "status": 200,
+    "headers": {"Content-Type": "application/json", "X-Request-ID": "sim-5012"},
+    "body": {
+      "authenticated": true,
+      "symbol": "AAPL",
+      "subscriptionActive": true,
+      "market": "US",
+      "clientId": "CLIENT-1042",
+      "quoteTime": "2026-12-18T15:42:59Z",
+      "bid": 185.48,
+      "ask": 185.52
+    }
+  }
+]

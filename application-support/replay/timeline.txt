@@ -1,0 +1,13 @@
+Simulated follow-up to the 18 December 2026 exercise. All times UTC.
+15:32:00  L1       Acknowledged the report. Next customer update due by 15:47.
+15:36:00  gateway  sim-4011 CLIENT-1042 US AAPL 403 INSUFFICIENT_ENTITLEMENTS
+15:36:02  gateway  sim-4012 CLIENT-1042 CA RY.TO 200 OK
+15:37:00  L1       Sent L2 the time window, affected clients, request IDs and sync warning.
+15:41:00  L2       Audit review found a skipped batch in the US permissions sync. US access was approved for CLIENT-1042 and CLIENT-2085 but missing from the active permissions on feed-server-01.
+15:42:00  L2       Reapplied the approved US permissions for both accounts and refreshed subscriptions. No change to plan or billing.
+15:42:10  gateway  sim-5011 CLIENT-1042 US AAPL 200 OK
+15:43:00  gateway  sim-5012 CLIENT-1042 US AAPL 200 OK
+15:44:00  L1       Reviewed streaming acknowledgments and event times for both clients.
+15:44:20  L1       Sent the promised update. Asked CLIENT-1042 to check the three affected symbols.
+15:46:00  customer CLIENT-1042 confirmed AAPL, MSFT and NVDA updates had resumed.
+15:46:10  L1       Solved the reporting client's ticket and requested a follow-up on skipped sync batches.

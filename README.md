@@ -37,12 +37,16 @@ structured troubleshooting, empathy, and a resolution-first mindset.
 
 ### Application Support Case Studies
 
-A client’s US stock quotes stopped updating while Canadian prices kept moving. These two simulated investigations show how I checked the service, measured the impact and explained my findings to the client and the next support team.
+**[Start with the complete incident →](application-support/complete-incident.md)**
+
+A client’s US stock quotes froze while Canadian prices kept moving. In this simulated support case, I followed the issue from the first report to customer confirmation. The first successful US response still contained a price more than 12 minutes old.
 
 | Case study | What I investigated | Skills |
 |---|---|---|
 | [AS-002 — US quotes stopped updating](application-support/linux-quote-freeze.md) | How I traced three rejected subscriptions to US access errors | Linux, Bash, journal and application logs, escalation |
 | [AS-003 — Who was affected by US access denials?](application-support/sql-access-review.md) | Which clients received denials and whether the reporting account had US access | SQL, joins, aggregation, time filters and data validation |
+| [AS-004 — Why did a connected client get a 403?](application-support/api-https-json.md) | How two requests narrowed the issue to US market access | HTTPS, curl, HTTP status codes, JSON |
+| [AS-005 — When is it safe to close a frozen quote ticket?](application-support/complete-incident.md) | How I scoped the incident and verified that real-time updates resumed | Linux, SQL, APIs, L2 escalation, customer communication and recovery checks |
 
 ### Customer Support Case Studies
 
